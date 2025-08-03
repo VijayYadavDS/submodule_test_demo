@@ -1,3 +1,6 @@
 [submodule "submodule1"]
 	path = submodule1
 	url = https://github.com/MLlover/submodule1.git
+[submodule "test2"]
+	path = test2
+	url = https://github.com/MLlover/submodule_main.git
